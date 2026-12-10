@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-10T06:51:50.885Z",
+  "browser": "158.0.4370.45",
+  "scope": "Real Stepper UI, identical native source dependencies and three tiny input cases; no external requests.",
+  "records": [
+    {
+      "mode": "original",
+      "observations": [
+        {
+          "case": "negative-integer",
+          "typed": "-1.5",
+          "input_value": "-1.5",
+          "on_change_value": "-1.5"
+        },
+        {
+          "case": "positive-integer",
+          "typed": "1.5",
+          "input_value": "1",
+          "on_change_value": "1"
+        },
+        {
+          "case": "negative-decimal",
+          "typed": "-1.5",
+          "input_value": "-1.5",
+          "on_change_value": "-1.5"
+        }
+      ],
+      "source_helper_sha256": "6748a897e046c7c15f0db450a54dd1081092004884024bdec7c76c46804e8fe5",
+      "screenshot": "original-stepper.png",
+      "screenshot_sha256": "edcead2f2a4a3f90f06a135683a3801d8e73a3567ea0443bdfac5b5b5301675b",
+      "page_errors": [],
+      "blocked_external_requests": []
+    },
+    {
+      "mode": "fixed",
+      "observations": [
+        {
+          "case": "negative-integer",
+          "typed": "-1.5",
+          "input_value": "-1",
+          "on_change_value": "-1"
+        },
+        {
+          "case": "positive-integer",
+          "typed": "1.5",
+          "input_value": "1",
+          "on_change_value": "1"
+        },
+        {
+          "case": "negative-decimal",
+          "typed": "-1.5",
+          "input_value": "-1.5",
+          "on_change_value": "-1.5"
+        }
+      ],
+      "source_helper_sha256": "cc207d5d03fda308a40b7e80601b73e38f41998d315448c6f548a1bd744719fd",
+      "screenshot": "fixed-stepper.png",
+      "screenshot_sha256": "1c1ff2c05abd149280bd5530247ecd3c5514820616bbb47664022ffa8cc260b2",
+      "page_errors": [],
+      "blocked_external_requests": []
+    }
+  ]
+}
